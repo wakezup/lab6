@@ -40,6 +40,6 @@ bool Record::operator==(const Record& other) const {
 /// <param name="record">Запись для вывода.</param>
 /// <returns>Поток вывода.</returns>
 std::ostream& operator<<(std::ostream& output, const Record& record) {
-  output << "{id: " << record.id_ << ",name: " << record.name_ << " }";
+  output << "{id: " << record.id_ << ", name: " << record.name_ << "}";
   return output;
 }
